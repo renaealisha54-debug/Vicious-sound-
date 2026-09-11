@@ -4,7 +4,7 @@
             "outputFile": "com.viciousseries.sound.app-mergeDebugResources-38:/values/values.xml",
             "map": [
                 {
-                    "source": "/data/data/com.termux/files/home/vicious-sound-android/app/src/main/res/values/strings.xml",
+                    "source": "/data/data/com.termux/files/home/Vicious-sound-/app/src/main/res/values/strings.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

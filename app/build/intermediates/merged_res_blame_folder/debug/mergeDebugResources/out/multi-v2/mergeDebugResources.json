@@ -223,7 +223,7 @@
             "outputFile": "com.viciousseries.sound.app-debug-40:/values_values.arsc.flat",
             "map": [
                 {
-                    "source": "/data/data/com.termux/files/home/vicious-sound-android/app/src/main/res/values/strings.xml",
+                    "source": "/data/data/com.termux/files/home/Vicious-sound-/app/src/main/res/values/strings.xml",
                     "from": {
                         "startLines": "2",
                         "startColumns": "4",

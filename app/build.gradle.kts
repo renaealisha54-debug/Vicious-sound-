@@ -15,6 +15,22 @@ android {
         versionName = "0.1.0"
     }
 
+    signingConfigs {
+        create("release") {
+            storeFile = file("../vicious-release.keystore")
+            storePassword = project.findProperty("VICIOUS_STORE_PASSWORD") as String? ?: ""
+            keyAlias = "vicious"
+            keyPassword = project.findProperty("VICIOUS_KEY_PASSWORD") as String? ?: ""
+        }
+    }
+
+    buildTypes {
+        release {
+            signingConfig = signingConfigs.getByName("release")
+            isMinifyEnabled = false
+        }
+    }
+
     buildFeatures {
         compose = true
     }
