@@ -1,2 +1,8 @@
 gradle.properties
 gradle.properties
+.gradle/
+build/
+app/build/
+*.keystore
+*.apk
+PATH_TO_FILE
