@@ -6,3 +6,9 @@ app/build/
 *.keystore
 *.apk
 PATH_TO_FILE
+node_modules/
+local.properties
+*.keystore
+*.jks
+build/
+.gradle/
